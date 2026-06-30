@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR4k0343/v1
+canonical_location: https://kanripo.org/bkk/KR4k0343/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 元嘉起居注一卷
+  identifiers:
+    krp: KR4k0343
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0343.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0343_001.yaml, hash: 'sha256:f04f28d0e2357af0978d7e44325ef24e67e568f2a3bd343daaaf32978af225b5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0343_001.markers.yaml, hash: 'sha256:ce11d2de53397458f67efda825d76844228a9497e86eef64eaa05dfc3dc0e4dd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0343_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 282
+  label: 元嘉起居注
+  type: section
+  level: 1
+hash: sha256:528cc88a325059b1e772e7d080016568a67093bc2e0ade6658a2937539f496a8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
